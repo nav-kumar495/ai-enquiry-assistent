@@ -1,0 +1,19 @@
+body {
+  font-family: Arial;
+}
+
+.chat-container {
+  width: 300px;
+  margin: 50px auto;
+}
+
+#chat-box {
+  border: 1px solid #ccc;
+  height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+input {
+  width: 70%;
+}
